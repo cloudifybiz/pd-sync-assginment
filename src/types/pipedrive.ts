@@ -91,5 +91,55 @@ export interface PipedrivePerson {
   cc_email: string;
   company_id: number;
   // Allow additional string keys for custom fields (like the hash-named fields in the JSON)
-  [key: string]: any;
+  [key: string]: unknown;
 }
+
+export interface MappingConfig {
+  pipedriveKey: string;
+  inputKey: string;
+}
+
+export interface PipedriveSearchItem {
+  result_score: number;
+  item: {
+    id: number;
+    type: string;
+    name: string;
+    phones?: string[];
+    emails?: string[];
+    visible_to?: number;
+    owner?: {
+      id: number;
+    };
+    [key: string]: unknown;
+  };
+}
+
+export interface PipedriveSearchResponse {
+  success: boolean;
+  data: {
+    items: PipedriveSearchItem[];
+  } | null;
+  additional_data?: {
+    pagination?: {
+      start: number;
+      limit: number;
+      more_items_in_collection: boolean;
+    };
+  };
+}
+
+export interface PipedriveApiResponse<T> {
+  success: boolean;
+  data: T;
+  error?: string;
+  error_info?: string;
+}
+
+export interface PipedrivePersonPayload {
+  name: string;
+  email?: Array<{ value: string; primary: boolean; label?: string }> | string;
+  phone?: Array<{ value: string; primary: boolean; label?: string }> | string;
+  [key: string]: unknown;
+}
+

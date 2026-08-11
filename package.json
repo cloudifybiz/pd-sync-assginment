@@ -7,9 +7,11 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "ts-node src/index.ts",
+    "update": "ts-node src/update.ts",
+    "delete": "ts-node src/delete.ts",
     "watch": "tsc --watch",
     "clean": "rm -rf dist",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "ts-node src/test.ts"
   },
   "keywords": [],
   "author": "",
