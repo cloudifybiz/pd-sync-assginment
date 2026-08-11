@@ -4,7 +4,7 @@ A TypeScript-based data synchronization service that reads input person data (`i
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 - Node.js (v18+)
@@ -79,7 +79,7 @@ inputData.json + mappings.json
 
 ---
 
-## 🧪 Evaluator Testing Scenarios & Verification
+##  Evaluator Testing Scenarios & Verification
 
 Here is how the synchronization engine processes the assignment's required evaluation scenarios:
 
